@@ -65,5 +65,5 @@
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/teamerr404/bugbounty-installer.git
+git clone https://github.com/Teamerr404/WIN-to-LINUX.git
 cd bugbounty-installer
